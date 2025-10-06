@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@theme{
+  ---color-primary:#F84565;
+  ---color-primary:#D63854;
+}
+*{
+    font-family:"Outfit",sans-serif;
+    scrollbar-width: thin;
+    scrollbar-color: #787777 #1e1e1e;
+}
+body{
+    color: white;
+    background-color:#09090B;
+}
+
+.no-scrollbar{
+  scrollbar-width: none;
+}
+/* in index.css or a global css file */
+.bg-primary-blur {
+  background-color: rgba(220, 38, 38, 0.3); /* red-600 with 30% opacity */
+}
+
+.text-primary-blur{
+  background-color: rgba(220, 38, 38, 0.3);
+}
+
+/* index.css */
+
+/* Primary colors with opacity */
+.bg-primary-10 {
+  background-color: rgba(239, 68, 68, 0.1); /* red-500 10% opacity */
+}
+.bg-primary-20 {
+  background-color: rgba(239, 68, 68, 0.2); /* red-500 20% opacity */
+}
+.bg-primary-30 {
+  background-color: rgba(239, 68, 68, 0.3); /* red-500 30% opacity */
+}
+.bg-primary-40 {
+  background-color: rgba(239, 68, 68, 0.4); /* red-500 40% opacity */
+}
+.bg-primary-50 {
+  background-color: rgba(239, 68, 68, 0.5); /* red-500 50% opacity */
+}
+.bg-primary-60 {
+  background-color: rgba(239, 68, 68, 0.6); /* red-500 60% opacity */
+}
+.bg-primary-70 {
+  background-color: rgba(239, 68, 68, 0.7); /* red-500 70% opacity */
+}
+.bg-primary-80 {
+  background-color: rgba(239, 68, 68, 0.8); /* red-500 80% opacity */
+}
+.bg-primary-90 {
+  background-color: rgba(239, 68, 68, 0.9); /* red-500 90% opacity */
+}
+.bg-primary-100 {
+  background-color: rgba(239, 68, 68, 1); /* red-500 100% opacity */
+}
+
+.shows-table-body tr {
+  background-color: rgba(255, 255, 255, 0.05); /* lighter than header */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.shows-table-body tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.08); /* slightly darker striping */
+}
+
+/* Remove number input spin buttons */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* For Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Invert the color of the calendar/time picker icon */
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="datetime-local"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
