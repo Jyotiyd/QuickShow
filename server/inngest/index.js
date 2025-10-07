@@ -45,6 +45,4 @@ const syncUserUpdation=inngest.createFunction(
     }
 
 )
-
-
 export const functions = [syncUserCreation,syncUserDeletion,syncUserUpdation];

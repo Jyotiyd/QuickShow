@@ -9,6 +9,14 @@ import mongoose from "mongoose";
           release_date:{type:String,required:true},
           original_language:{type:String},
           tagline:{type:String},
-          genres:{type:String}
+          genres:{type:Array,required:true},
+          casts:{type:Array,required:true},
+          vote_average:{type:Number,required:true},
+          runtime:{type:Number,required:true},
+    },{
+         timestamps:true
     }
  )
+
+ const Movie=mongoose.model('Movie',movieSchema)
+ export default Movie;
